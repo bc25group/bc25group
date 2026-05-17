@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Platform</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)),
+                url('background.jpeg') center/cover fixed;
+            color: white;
+        }
+
+        .navbar {
+            padding: 15px 40px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+        }
+
+        .logo {
+            width: 90px;
+        }
+
+        .project-detail {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 50px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            animation: fadeUp 1s ease;
+        }
+
+        .project-detail h1 {
+            font-size: 42px;
+            color: #00d4ff;
+        }
+
+        .project-detail img {
+            width: 100%;
+            max-width: 500px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin: 25px auto;
+            display: block;
+        }
+
+        .project-detail p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e6e6e6;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 28px;
+            border-radius: 40px;
+            background: linear-gradient(135deg, #00d4ff, #0b2545);
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        a:hover {
+            background: white;
+            color: black;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            background: rgba(0, 212, 255, 0.08);
+            padding: 25px;
+            border-radius: 18px;
+            transition: 0.4s ease;
+            border: 1px solid rgba(0, 212, 255, 0.15);
+            text-align: left;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            background: rgba(0, 212, 255, 0.15);
+            box-shadow: 0 10px 25px rgba(0, 212, 255, 0.25);
+        }
+
+        .feature-box h3 {
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+
+        .feature-box p {
+            color: #ddd;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <img src="picture .jpeg" class="logo">
+    </nav>
+
+    <section class="project-detail">
+
+        <h1>E-Commerce Platform</h1>
+
+        <img src="Top eCommerce Platforms 2025_ Best Choices for Online Sellers.jpg">
+
+        <p>
+            The E-Commerce Marketplace Platform is a digital system designed to connect buyers and sellers through a
+            modern online shopping experience. It allows vendors to create and manage their own stores, upload products,
+            and track orders in real time. Customers can browse products, make secure payments, and receive delivery
+            updates through an integrated tracking system.
+        </p>
+
+        <p>
+            The platform also includes mobile money integration, an admin dashboard for managing sales and inventory,
+            and analytics tools to help sellers understand customer behavior and improve business performance. It is
+            designed to support scalable online businesses and improve digital trade efficiency.
+        </p>
+        <!--features-->
+
+        <div class="features">
+
+            <div class="feature-box">
+                <h3>🛒 Product Dashboard</h3>
+                <p>Clean and organized interface for managing products, categories, prices, and stock levels in real
+                    time.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>⚡ Real-Time Orders</h3>
+                <p>Live tracking of customer orders, payments, and delivery status for smooth business operations.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>🔐 Secure Payments</h3>
+                <p>Integrated payment system with secure transactions using mobile money and other digital payment
+                    methods.</p>
+            </div>
+
+        </div>
+
+        <a href="projects.html">← Back to Projects</a>
+
+    </section>
+
+</body>
+
+</html>

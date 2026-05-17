@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BC25 Group</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="picture .jpeg" alt="Logo" class="logo">
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="members.html">Members</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="news.html">News</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="event.html">Events</a></li>
+
+            <li><a href="join.html" class="join-btn" id="joinBtn">Join Us</a></li>
+
+            <li id="userArea" style="display:none;">
+
+                <div class="user-profile" onclick="openProfile()">
+
+                    <img id="profileImage" src="https://i.pravatar.cc/40" alt="profile">
+
+                    <span id="profileUsername">User</span>
+
+                </div>
+
+            </li>
+
+            <li>
+                <button id="logoutBtn" style="display:none;" onclick="logoutUser()">
+                    Logout
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="overlay">
+            <h1>Innovate. Implement. <br>
+                <span>Impact.</span>
+            </h1>
+
+            <p>From classroom to real-world IT solutions.</p>
+
+            <!-- NEW PARAGRAPH -->
+            <p class="hero-text">
+                BC25 Group is a team of IT students focused on building practical systems,
+                websites, and networking solutions that solve real problems.
+            </p>
+
+            <!-- BUTTONS -->
+            <div class="hero-buttons">
+                <a href="about.html" class="hero-btn about-btn">About Us</a>
+                <a href="projects.html" class="hero-btn project-btn">Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO SECTION -->
+    <section class="info-section">
+        <div class="info-container">
+
+            <div class="info-card">
+                <div class="card-content">
+                    <img src="mission icon.jpg" alt="Mission">
+                    <div class="card-text">
+                        <h3>Our Mission</h3>
+                        <p>
+                            To develop practical IT solutions that solve real-world problems
+                            while building strong technical and teamwork skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-content">
+                    <img src="vision icon.jpg" alt="Vision">
+                    <div class="card-text">
+                        <h3>Our Vision</h3>
+                        <p>
+                            To become a leading student tech group known for innovation,
+                            creativity, and impactful digital solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-content">
+                    <img src="team icon.jpg" alt="Team">
+                    <div class="card-text">
+                        <h3>Our Team</h3>
+                        <p>
+                            A group of passionate IT students working together to design,
+                            build, and deliver quality tech projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="card-content">
+                    <img src="what we do icon.jpg" alt="What We Do">
+                    <div class="card-text">
+                        <h3>What We Do</h3>
+                        <p>
+                            We create websites, systems, and network solutions while gaining
+                            real-world experience through collaboration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECT SECTION -->
+    <section class="project-section">
+        <h2>Projects Showcase</h2>
+
+        <div class="project-container">
+
+            <a href="project1.html" class="project-card">
+                <img src="Emergence of Data Analytics Courses_ Closing the Skills Gap in the Digital Era.jpg"
+                    alt="DataInsight">
+                <div class="project-text">
+                    <h3>DataInsight Platform</h3>
+                    <p>2026</p>
+                </div>
+            </a>
+
+            <a href="project2.html" class="project-card">
+                <img src="Network Monitoring System.jpg" alt="Network System">
+                <div class="project-text">
+                    <h3>Network Monitoring System</h3>
+                    <p>2026</p>
+                </div>
+            </a>
+
+            <a href="project3.html" class="project-card">
+                <img src="Computer lab.jpg" alt="School System">
+                <div class="project-text">
+                    <h3>School Management System</h3>
+                    <p>2025</p>
+                </div>
+            </a>
+
+            <!-- VIEW ALL BUTTON -->
+            <div class="view-all-wrapper">
+                <a href="projects.html" class="view-all-btn">View All Projects Here</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-section">
+        <div class="why-header">
+            <h2>Why Choose BC25 Group?</h2>
+            <p>
+                We combine creativity, technical skills, and teamwork to deliver
+                practical IT solutions for schools, businesses, and organizations.
+            </p>
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-box">
+                <h3>Modern Solutions</h3>
+                <p>
+                    We develop modern websites, systems, and networking solutions
+                    using current technologies and industry practices.
+                </p>
+            </div>
+
+            <div class="why-box">
+                <h3>Creative Team</h3>
+                <p>
+                    Our team members bring fresh ideas and innovative thinking
+                    to every project we build.
+                </p>
+            </div>
+
+            <div class="why-box">
+                <h3>Reliable Support</h3>
+                <p>
+                    We focus on quality work, collaboration, and continuous
+                    improvement to ensure successful results.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+
+        <div class="stat-box">
+            <h2>15+</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>10+</h2>
+            <p>Team Members</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>5+</h2>
+            <p>IT Solutions Built</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>100%</h2>
+            <p>Dedication & Teamwork</p>
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="testimonial-section">
+
+        <div class="testimonial-header">
+            <h2>What People Say</h2>
+        </div>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial-card">
+                <p>
+                    “BC25 Group delivered a professional and modern system design
+                    with excellent teamwork and creativity.”
+                </p>
+
+                <h4>— Project Supervisor</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>
+                    “Their website designs are clean, responsive, and visually
+                    attractive. Great work from the team.”
+                </p>
+
+                <h4>— Client Feedback</h4>
+            </div>
+
+            <div class="testimonial-card">
+                <p>
+                    “A passionate group of young IT professionals focused on
+                    innovation and real-world solutions.”
+                </p>
+
+                <h4>— Technology Mentor</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta-section">
+
+        <h2>Ready To Work With BC25 Group?</h2>
+
+        <p>
+            Let’s build innovative digital solutions together.
+        </p>
+
+        <a href="contact.html" class="cta-btn">
+            Contact Us Today
+        </a>
+
+    </section>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

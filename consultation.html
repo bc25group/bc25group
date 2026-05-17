@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultation - BC25 Group</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.75),
+                    rgba(0, 0, 0, 0.88)),
+                url("background.jpeg") center/cover fixed;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            overflow-x: hidden;
+        }
+
+        /* FLOATING GLOW */
+        body::before,
+        body::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(0, 212, 255, 0.15);
+            filter: blur(50px);
+            z-index: 0;
+        }
+
+        body::before {
+            width: 250px;
+            height: 250px;
+            top: 5%;
+            left: 5%;
+        }
+
+        body::after {
+            width: 200px;
+            height: 200px;
+            bottom: 5%;
+            right: 5%;
+        }
+
+        /* BOOKING SECTION */
+        .booking-section {
+            width: 100%;
+            padding: 60px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* CONTAINER */
+        .booking-container {
+            max-width: 700px;
+            margin: auto;
+
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+
+            padding: 50px;
+            border-radius: 30px;
+
+            border: 1px solid rgba(255, 255, 255, 0.1);
+
+            box-shadow:
+                0 15px 40px rgba(0, 0, 0, 0.35),
+                0 0 25px rgba(0, 212, 255, 0.08);
+
+            animation: fadeUp 1s ease;
+        }
+
+        /* TITLE */
+        .booking-container h1 {
+            font-size: 48px;
+            text-align: center;
+            color: #00d4ff;
+            margin-bottom: 15px;
+        }
+
+        /* SUBTITLE */
+        .booking-container p {
+            text-align: center;
+            color: #dddddd;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        /* FORM */
+        .booking-container form {
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        /* INPUTS */
+
+        /* TEXTAREA */
+        textarea {
+            resize: none;
+        }
+
+        /* BUTTON */
+        .booking-container button {
+            padding: 16px;
+
+            border: none;
+            border-radius: 40px;
+
+            background: linear-gradient(135deg, #00d4ff, #0b2545);
+
+            color: white;
+            font-size: 17px;
+            font-weight: 600;
+
+            cursor: pointer;
+
+            transition: 0.4s ease;
+        }
+
+        .booking-container button:hover {
+            transform: translateY(-5px) scale(1.02);
+
+            box-shadow:
+                0 10px 25px rgba(0, 212, 255, 0.25);
+        }
+
+        /* ANIMATION */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            .booking-container {
+                padding: 35px 25px;
+            }
+
+            .booking-container h1 {
+                font-size: 34px;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <section class="booking-section">
+
+        <div class="booking-container">
+
+            <h1>Consultation</h1>
+
+            <p>
+                Fill the form below and our team will contact you shortly
+                to discuss your data analysis project and requirements.
+            </p>
+
+            <form action="https://api.web3forms.com/submit" method="POST">
+
+                <!-- Web3Forms Access Key -->
+                <input type="hidden" name="access_key" value="e7560e74-21c4-4cbd-a783-fc931a280e05">
+
+                <!-- Email Subject -->
+                <input type="hidden" name="subject" value="New BC25 Booking">
+
+                <!-- Name -->
+                <input type="text" name="name" placeholder="Your Name" required>
+
+                <!-- Email -->
+                <input type="email" name="email" placeholder="Your Email" required>
+                <!--number-->
+                <input type="tel" name="phone" placeholder="Enter Your Phone Number" required>
+                <!-- Message -->
+                <textarea name="message" placeholder="Your Message" required></textarea>
+
+                <!-- Submit -->
+                <button type="submit">
+                    Submit
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)),
+                url('background.jpeg') center/cover fixed;
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            padding: 15px 40px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            width: 90px;
+        }
+
+        /* PROJECT BOX */
+        .project-detail {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 50px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(15px);
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            animation: fadeUp 1s ease;
+        }
+
+        .project-detail h1 {
+            font-size: 42px;
+            color: #00d4ff;
+            margin-bottom: 20px;
+        }
+
+        .project-detail img {
+            width: 100%;
+            max-width: 500px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 18px;
+            margin: 25px auto;
+            display: block;
+            transition: 0.4s ease;
+        }
+
+        .project-detail img:hover {
+            transform: scale(1.03);
+        }
+
+        .project-detail p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e6e6e6;
+            margin-bottom: 15px;
+        }
+
+        /* BACK BUTTON */
+        a {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 14px 28px;
+            border-radius: 40px;
+            text-decoration: none;
+            background: linear-gradient(135deg, #00d4ff, #0b2545);
+            color: white;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        a:hover {
+            background: white;
+            color: #111;
+            transform: translateY(-4px);
+        }
+
+        /* ANIMATION */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .project-detail {
+                padding: 25px;
+                margin: 50px 15px;
+            }
+
+            .project-detail h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="picture .jpeg" class="logo">
+        </div>
+    </nav>
+
+    <!-- CONTENT -->
+    <section class="project-detail">
+
+        <h1>School Management System</h1>
+
+        <img src="Computer lab.jpg" alt="School System">
+
+        <p>
+            The School Management System is a digital platform that helps manage students, teachers, classes, and
+            academic records efficiently.
+        </p>
+
+        <p>
+            It reduces manual work and improves communication between staff, students, and administration.
+        </p>
+
+        <a href="projects.html">← Back to Projects</a>
+
+    </section>
+
+</body>
+
+</html>

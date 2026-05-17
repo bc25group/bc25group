@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)),
+                url('background.jpeg') center/cover fixed;
+            color: white;
+        }
+
+        .navbar {
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            width: 90px;
+        }
+
+        /* PROJECT HERO */
+        .project-detail {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: fadeUp 1s ease;
+        }
+
+        .project-detail h1 {
+            font-size: 42px;
+            color: #00d4ff;
+            margin-bottom: 25px;
+        }
+
+        .project-detail img {
+            width: 100%;
+            max-width: 750px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            transition: 0.4s ease;
+        }
+
+        .project-detail img:hover {
+            transform: scale(1.02);
+        }
+
+        .project-detail p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #e6e6e6;
+            margin-bottom: 15px;
+        }
+
+        /* FEATURES BOX */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .feature-box {
+            background: rgba(0, 212, 255, 0.08);
+            padding: 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-6px);
+            background: rgba(0, 212, 255, 0.15);
+        }
+
+        .feature-box h3 {
+            color: #00d4ff;
+            margin-bottom: 10px;
+        }
+
+        /* BUTTON */
+        .back-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            background: #00d4ff;
+            color: #111;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            transform: translateY(-4px);
+            background: white;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .project-detail h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo-area">
+            <img src="picture .jpeg" class="logo">
+        </div>
+    </nav>
+
+    <!-- PROJECT CONTENT -->
+    <section class="project-detail">
+
+        <h1>E-Learning Platform</h1>
+
+        <img src="Revolutionizing Learning with Online Education Platforms (1).jpg"
+            alt="Project Image">
+
+        <p>
+            The E-Learning Platform is a modern digital learning system designed to provide students and instructors
+            with an interactive online education experience. It allows users to access learning materials, attend
+            virtual classes, and complete assignments from anywhere.
+        </p>
+
+        <p>
+            The platform improves communication between students and teachers while supporting flexible and efficient
+            learning through video lessons, quizzes, performance tracking, and real-time academic updates.
+        </p>
+
+        <!-- FEATURES -->
+        <div class="features">
+
+            <div class="feature-box">
+                <h3>🎓 Online Classes</h3>
+                <p>Interactive virtual classrooms with video lessons, live sessions, and digital learning resources.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>📚 Assignment & Quiz System</h3>
+                <p>Students can complete assignments, take quizzes, and receive instant academic feedback online.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>📊 Student Performance Tracking</h3>
+                <p>Real-time monitoring of student progress, grades, attendance, and learning activities.</p>
+            </div>
+
+        </div>
+
+        <a href="projects.html" class="back-btn">← Back to Projects</a>
+
+    </section>
+
+</body>
+
+</html>
